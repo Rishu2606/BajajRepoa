@@ -1,3 +1,7 @@
+on:
+  push:
+    branches: [main] # Deploy only from main (or use [push] to deploy on every push)
+
 jobs:
   build:
     runs-on: ubuntu-latest
